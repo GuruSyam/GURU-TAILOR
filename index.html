@@ -36,3 +36,66 @@
 <script>
 document.getElementById('orderForm').addEventListener('submit',function(e){e.preventDefault();const v=id=>document.getElementById(id).value.trim();const waiver=document.getElementById('waiver').checked;const msg=['GURU TAILOR - New Customer Enquiry','Name: '+v('name'),'Mobile: '+v('phone'),'Area: '+(v('area')||'Not provided'),'Service: '+v('service'),'Size: '+(v('size')||'Not selected'),'Quantity: '+(v('qty')||'1'),'Measurements / details: '+(v('measure')||'None'),'Enquiry type: '+v('purpose'),'Advance: '+(waiver?'Customer requests waiver - OWNER APPROVAL REQUIRED':'As per the advance guide; confirm final amount with shop')].join('\n');window.open('https://wa.me/918356990929?text='+encodeURIComponent(msg),'_blank');});
 </script></body></html>
+<section id="reviews">
+  <div class="wrap">
+    <h2 class="section-title">Customer Reviews ⭐</h2>
+    <p class="sub">Have you ordered from GURU TAILOR? Share your experience.</p>
+    <div class="formbox">
+      <form id="reviewForm">
+        <div class="grid">
+          <div class="field">
+            <label>Customer name *</label>
+            <input id="reviewName" required placeholder="Your name">
+          </div>
+          <div class="field">
+            <label>Mobile number *</label>
+            <input id="reviewPhone" required inputmode="numeric"
+              pattern="[0-9]{10}" maxlength="10" placeholder="10-digit number">
+          </div>
+          <div class="field full">
+            <label>Your rating *</label>
+            <select id="reviewRating" required>
+              <option value="">Select rating</option>
+              <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+              <option value="4">⭐⭐⭐⭐ Very good</option>
+              <option value="3">⭐⭐⭐ Good</option>
+              <option value="2">⭐⭐ Average</option>
+              <option value="1">⭐ Needs improvement</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label>Your feedback *</label>
+            <textarea id="reviewComment" required placeholder="Write your experience"></textarea>
+          </div>
+          <div class="field full">
+            <label class="checkrow">
+              <input type="checkbox" id="reviewOrder" required>
+              I confirm that I have placed an order with GURU TAILOR.
+            </label>
+          </div>
+          <div class="field full">
+            <button class="btn" type="submit">Submit review on WhatsApp</button>
+            <p class="hint">Reviews are verified before publishing.</p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<script>
+document.getElementById('reviewForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const message = [
+    'GURU TAILOR - Customer Review',
+    'Name: ' + v('reviewName'),
+    'Mobile: ' + v('reviewPhone'),
+    'Rating: ' + v('reviewRating') + '/5 stars',
+    'Feedback: ' + v('reviewComment'),
+    'Customer confirms an order was placed.',
+    'Please verify before publishing.'
+  ].join('\n');
+  window.open('https://wa.me/918356990929?text=' + encodeURIComponent(message), '_blank');
+});
+</script>
