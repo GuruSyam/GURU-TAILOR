@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>GURU STITCH | Tailoring & Fabric</title>
+<style>
+:root{--bg:#101010;--panel:#191919;--gold:#d6b36a;--muted:#b8b2a5;--white:#f8f5ee;--line:#39352d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+a{color:inherit}
+.wrap{width:min(1100px,92%);margin:auto}
+.top{padding:18px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:#101010f2;backdrop-filter:blur(10px);z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{font-weight:800;letter-spacing:3px;color:var(--gold);font-size:20px}
+.nav a{font-size:13px;text-decoration:none;color:var(--muted);margin-left:16px}
+.hero{padding:76px 0 64px;background:radial-gradient(ellipse at 80% 20%,#4a3920 0,transparent 45%),linear-gradient(130deg,#171717,#0d0d0d)}
+.eyebrow{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:12px}
+.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.04;margin:14px 0}
+.hero p{color:#d0c9bb;max-width:620px}
+.btn{display:inline-block;border:1px solid var(--gold);background:var(--gold);color:#17130b;padding:12px 19px;border-radius:5px;text-decoration:none;font-weight:700;cursor:pointer}
+.btn.secondary{background:transparent;color:var(--gold)}
+section{padding:54px 0}
+.section-title{font-size:30px;margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 24px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:20px}
+.card h3{color:var(--gold);margin:0 0 7px}
+.card p{color:var(--muted);font-size:14px;margin:0}
+.formbox{background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+label{font-size:13px;color:#e6d9bd}
+input,select,textarea{width:100%;background:#101010;color:var(--white);border:1px solid #514a3c;border-radius:5px;padding:12px;font:inherit}
+textarea{min-height:90px;resize:vertical}
+.hint{color:var(--muted);font-size:12px}
+.checkrow{display:flex;gap:9px;align-items:flex-start;color:var(--muted);font-size:13px}
+.checkrow input{width:auto;margin-top:4px}
+.summary{background:#111;border:1px dashed #655331;border-radius:7px;padding:14px;margin:16px 0;color:#e7d6b3}
+.footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}
+.gold{color:var(--gold)}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.hero{padding:54px 0}.nav a{display:none}.formbox{padding:15px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <div class="brand">GURU STITCH</div>
+    <nav><a href="#services">SERVICES</a><a href="#order">PLACE AN ENQUIRY</a><a href="#contact">CONTACT</a></nav>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Tailoring • Fabric • Alterations</div>
+    <h1>Style that fits.<br><span class="gold">Made for you.</span></h1>
+    <p>Shirt and pant stitching, fabric enquiries and alterations. Visit our Ghatkopar shop or send your requirements directly on WhatsApp.</p>
+    <a class="btn" href="#order">Start an enquiry</a>
+    <a class="btn secondary" href="https://wa.me/918356990929" target="_blank" rel="noopener">WhatsApp us</a>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="section-title">Our services</h2>
+    <p class="sub">Choose what you need. We’ll confirm fabric details, measurements, price and delivery with you.</p>
+    <div class="cards">
+      <div class="card"><h3>Shirt fabric + stitching</h3><p>Choose shirt fabric and get it stitched to your preference.</p></div>
+      <div class="card"><h3>Shirt stitching only</h3><p>Bring your own fabric for shirt stitching.</p></div>
+      <div class="card"><h3>Pant fabric + stitching</h3><p>Ask us about available pant fabrics and stitching.</p></div>
+      <div class="card"><h3>Pant stitching only</h3><p>Bring your own fabric for pant stitching.</p></div>
+      <div class="card"><h3>Alterations</h3><p>Visit the shop or message us about your alteration.</p></div>
+      <div class="card"><h3>Fabric only</h3><p>Ask about fabric availability and pricing without stitching.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="order">
+  <div class="wrap">
+    <h2 class="section-title">Customer enquiry form</h2>
+    <p class="sub">Fill in your details. Your enquiry will open in WhatsApp for you to send to GURU STITCH.</p>
+    <div class="formbox">
+      <form id="orderForm">
+        <div class="grid">
+          <div class="field"><label for="name">Full name *</label><input id="name" required placeholder="Your name"></div>
+          <div class="field"><label for="phone">Mobile number *</label><input id="phone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number"></div>
+          <div class="field"><label for="area">Area / City / PIN code</label><input id="area" placeholder="e.g. Ghatkopar, Mumbai"></div>
+          <div class="field">
+            <label for="service">What do you need? *</label>
+            <select id="service" required>
+              <option value="">Select a service</option>
+              <option>Shirt fabric + stitching</option>
+              <option>Shirt stitching only</option>
+              <option>Pant fabric + stitching</option>
+              <option>Pant stitching only</option>
+              <option>Shirt + Pant fabric and stitching</option>
+              <option>Fabric only</option>
+              <option>Alteration</option>
+              <option>Other enquiry</option>
+            </select>
+          </div>
+          <div class="field"><label for="size">Size</label><select id="size"><option value="">Select size</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option><option>XXXL</option><option>Custom measurements</option><option>I'll visit the shop for measurements</option></select></div>
+          <div class="field"><label for="qty">Quantity</label><input id="qty" type="number" min="1" value="1"></div>
+          <div class="field full"><label for="measure">Measurements / extra details</label><textarea id="measure" placeholder="Add measurements, fabric preference or any special instructions"></textarea></div>
+          <div class="field full"><label for="purpose">Enquiry type</label><select id="purpose"><option>Place an order</option><option>Ask about fabric or prices</option><option>Discuss before deciding</option></select></div>
+          <div class="field full">
+            <div class="summary">
+              <strong class="gold">Advance payment guide</strong><br>
+              Shirt stitching: ₹300 advance<br>
+              Pant stitching: ₹400 advance<br>
+              Shirt + Pant combo: ₹500 advance<br>
+              Fabric + stitching: 50% advance (after price confirmation).
+              <p class="hint">Final amount and payment instructions will be confirmed by the shop.</p>
+            </div>
+          </div>
+          <div class="field full">
+            <label class="checkrow"><input type="checkbox" id="waiver"> I am an existing / known customer or friend and would like to request advance waiver (owner approval required).</label>
+            <p class="hint">Only GURU STITCH can approve an advance waiver. Selecting this does not automatically waive payment.</p>
+          </div>
+          <div class="field full"><button class="btn" type="submit">Send enquiry on WhatsApp</button></div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2 class="section-title">Visit or contact us</h2>
+    <div class="cards">
+      <div class="card"><h3>Ghatkopar shop</h3><p>Laxmi House, Plot No. 200, Gr. Floor, R. B. Mehta Marg, near Punjab Shind Dairy backside, Ghatkopar (E), Mumbai - 400 77</p></div>
+      <div class="card"><h3>WhatsApp</h3><p><a class="gold" href="https://wa.me/918356990929" target="_blank" rel="noopener">+91 83569 90929</a></p></div>
+      <div class="card"><h3>Instagram</h3><p><a class="gold" href="https://www.instagram.com/gurutailor400077?bqrl=bDhoMDVieWtzaW5q" target="_blank" rel="noopener">Follow GURU STITCH</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2 class="section-title">Customer Reviews ⭐</h2>
+    <p class="sub">Have you ordered from GURU STITCH? Share your experience.</p>
+    <div class="formbox">
+      <form id="reviewForm">
+        <div class="grid">
+          <div class="field"><label for="reviewName">Customer name *</label><input id="reviewName" required placeholder="Your name"></div>
+          <div class="field"><label for="reviewPhone">Mobile number *</label><input id="reviewPhone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit number"></div>
+          <div class="field full">
+            <label for="reviewRating">Your rating *</label>
+            <select id="reviewRating" required><option value="">Select rating</option><option value="5">⭐⭐⭐⭐⭐ Excellent</option><option value="4">⭐⭐⭐⭐ Very good</option><option value="3">⭐⭐⭐ Good</option><option value="2">⭐⭐ Average</option><option value="1">⭐ Needs improvement</option></select>
+          </div>
+          <div class="field full"><label for="reviewComment">Your feedback *</label><textarea id="reviewComment" required placeholder="Write your experience"></textarea></div>
+          <div class="field full"><label class="checkrow"><input type="checkbox" id="reviewOrder" required> I confirm that I have placed an order with GURU STITCH.</label></div>
+          <div class="field full"><button class="btn" type="submit">Submit review on WhatsApp</button><p class="hint">Reviews are verified before publishing.</p></div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="wrap">© GURU STITCH. Tailoring enquiries and orders are confirmed directly by the shop.</div></footer>
+
+<script>
+document.getElementById('orderForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const v = id => document.getElementById(id).value.trim();
+  const service = v('service');
+  const waiver = document.getElementById('waiver').checked;
+
+  let advance = 'No fixed advance shown; confirm with shop';
+
+  if (service === 'Shirt stitching only') {
+    advance = '₹300';
+  } else if (service === 'Pant stitching only') {
+    advance = '₹400';
+  } else if (service === 'Shirt + Pant fabric and stitching') {
+    advance = '₹500';
+  } else if (
+    service === 'Shirt fabric + stitching' ||
+    service === 'Pant fabric + stitching'
+  ) {
+    advance = '50% after price confirmation';
+  }
+
+  const advanceMessage = waiver
+    ? 'Customer requests advance waiver - OWNER APPROVAL REQUIRED. Normal advance: ' + advance
+    : 'Advance required: ' + advance;
+
+  const msg = [
+    'GURU STITCH - New Customer Enquiry',
+    'Name: ' + v('name'),
+    'Mobile: ' + v('phone'),
+    'Area: ' + (v('area') || 'Not provided'),
+    'Service: ' + service,
+    'Size: ' + (v('size') || 'Not selected'),
+    'Quantity: ' + (v('qty') || '1'),
+    'Measurements / details: ' + (v('measure') || 'None'),
+    'Enquiry type: ' + v('purpose'),
+    'Advance: ' + advanceMessage
+  ].join('\n');
+
+  window.open('https://wa.me/918356990929?text=' + encodeURIComponent(msg), '_blank');
+});
+
+document.getElementById('reviewForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const message = [
+    'GURU STITCH - Customer Review',
+    'Name: ' + v('reviewName'),
+    'Mobile: ' + v('reviewPhone'),
+    'Rating: ' + v('reviewRating') + '/5 stars',
+    'Feedback: ' + v('reviewComment'),
+    'Customer confirms an order was placed.',
+    'Please verify before publishing.'
+  ].join('\n');
+  window.open('https://wa.me/918356990929?text=' + encodeURIComponent(message), '_blank');
+});
+</script>
+</body>
+</html>
