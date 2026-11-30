@@ -39,7 +39,7 @@ document.getElementById('orderForm').addEventListener('submit',function(e){e.pre
 <section id="reviews">
   <div class="wrap">
     <h2 class="section-title">Customer Reviews ⭐</h2>
-    <p class="sub">Have you ordered from GURU TAILOR? Share your experience.</p>
+    <p class="sub">Have you ordered from GURU STITCH? Share your experience.</p>
     <div class="formbox">
       <form id="reviewForm">
         <div class="grid">
@@ -70,7 +70,7 @@ document.getElementById('orderForm').addEventListener('submit',function(e){e.pre
           <div class="field full">
             <label class="checkrow">
               <input type="checkbox" id="reviewOrder" required>
-              I confirm that I have placed an order with GURU TAILOR.
+              I confirm that I have placed an order with GURU STITCH.
             </label>
           </div>
           <div class="field full">
@@ -88,7 +88,7 @@ document.getElementById('reviewForm').addEventListener('submit', function(e) {
   e.preventDefault();
   const v = id => document.getElementById(id).value.trim();
   const message = [
-    'GURU TAILOR - Customer Review',
+    'GURU STITCH - Customer Review',
     'Name: ' + v('reviewName'),
     'Mobile: ' + v('reviewPhone'),
     'Rating: ' + v('reviewRating') + '/5 stars',
